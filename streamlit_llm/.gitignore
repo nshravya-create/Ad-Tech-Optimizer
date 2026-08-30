@@ -1,0 +1,25 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environment and Secrets (CRITICAL for Security)
+.env
+.streamlit/secrets.toml
+
+# Local databases & MLflow tracking artifacts
+mlflow.db
+mlruns/
+
+# Temporary scratch scripts & logs
+scratch/
+*.log
+
+# Pytest / Cache directories
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Operating System files
+.DS_Store
+Thumbs.db
