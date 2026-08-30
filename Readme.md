@@ -1,0 +1,1 @@
+'Built an end-to-end data platform to help businesses optimize ad spend using PySpark, Databricks, and AWS S3. Includes synthetic data generation, a Medallion architecture pipeline (Bronze/Silver/Gold), 50+ engineered features, and an interactive Streamlit dashboard for AI-powered ad insights.'
